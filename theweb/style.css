@@ -1,0 +1,53 @@
+/* Sleek & Professional Palette (Matches Screenshot) */
+:root {
+  --bs-primary: #2196F3;         /* Bright Blue */
+  --bs-secondary: #90CAF9;       /* Light Sky Blue */
+  --bs-info: #E3F2FD;            /* Pale Blue */
+  --bs-info-rgb: 227, 242, 253;
+  --bs-accent: #BBDEFB;          /* Soft Blue */
+  --bs-success: #64B5F6;         /* Aqua Sky */
+  --bs-danger: #EF9A9A;          /* Light Coral */
+  --bs-light: #FFFFFF;           /* White */
+  --bs-dark: #263238;            /* Charcoal Gray */
+}
+
+/* Hero Section */
+.hero-section {
+  height: 90vh;
+  overflow: hidden;
+  position: relative;
+  background: linear-gradient(120deg, var(--bs-secondary), var(--bs-info));
+}
+
+.hero-img {
+  height: 100%;
+  object-fit: cover;
+  filter: brightness(65%);
+}
+
+.hero-overlay {
+  background-color: rgba(33, 150, 243, 0.3); /* Transparent bright blue overlay */
+}
+
+.hero-content {
+  z-index: 2;
+  color: var(--bs-light); /* Use white for better contrast on blue */
+}
+
+/* Background gradient using modern tones */
+.bg-primary {
+  background: linear-gradient(
+    90deg,
+    var(--bs-primary),
+    var(--bs-accent),
+    var(--bs-secondary)
+  ) !important;
+}
+
+/* Carousel Styling */
+.carousel-item img {
+  height: 500px;
+  object-fit: cover;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
